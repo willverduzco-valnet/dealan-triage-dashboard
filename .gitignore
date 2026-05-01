@@ -1,0 +1,8 @@
+# triage.js is hosted on Google Drive — never commit it to the public repo
+triage.js
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
